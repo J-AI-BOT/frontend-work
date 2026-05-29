@@ -1,0 +1,76 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family: Arial, sans-serif;
+}
+
+body{
+  height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  background:rgb(140, 233, 217);
+  color:rgb(8, 115, 177);
+}
+
+.container{
+  width:80%;
+  max-width:900px;
+  text-align:center;
+  height: auto;
+}
+
+h1{
+  margin-bottom:30px;
+  font-size:40px;
+}
+
+.quote-box{
+  background:url('https://images.unsplash.com/photo-1506744038136-46273834b3fb?q=80&w=1200')
+  center/cover;
+  color: rgb(10, 10, 10);
+  padding:60px 30px;
+  border-radius:20px;
+  position:relative;
+  overflow:hidden;
+}
+
+.quote-box::before{
+  content:"";
+  position:absolute;
+  inset:0;
+  background:rgba(156, 218, 207, 0.404);
+}
+
+.quote-box p,
+.quote-box h3,
+.buttons{
+  position:relative;
+  z-index:2;
+}
+
+#quote{
+  font-size:28px;
+  color:#222;
+  margin-bottom:20px;
+}
+
+#author{
+  color:#a79d9d;
+  margin-bottom:30px;
+}
+
+.buttons button{
+  padding:12px 20px;
+  border:none;
+  margin:10px;
+  cursor:pointer;
+  border-radius:8px;
+  font-size:16px;
+  transition:0.3s;
+}
+
+.buttons button:hover{
+  transform:scale(1.05);
+}
